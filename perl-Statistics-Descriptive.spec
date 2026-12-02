@@ -3,10 +3,10 @@
 Summary:	Module of basic descriptive statistical functions
 Name:		perl-%{modname}
 Version:	3.0801
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Statistics-Descriptive
 Source0:	http://www.cpan.org/modules/by-module/Statistics/Statistics-Descriptive-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
